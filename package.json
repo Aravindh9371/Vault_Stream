@@ -1,0 +1,13 @@
+{
+  "name": "vaultstream",
+  "version": "2.0.0",
+  "description": "VaultStream — Secure local OTT platform with cryptographic protection against MITM, DDoS, and network attacks",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "generate-certs": "node generate-certs.js"
+  },
+  "keywords": ["ott", "streaming", "security", "cryptography", "local"],
+  "author": "VaultStream",
+  "license": "MIT"
+}
